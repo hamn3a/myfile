@@ -1,0 +1,15 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+.navbar{
+    color: rgb(192, 10, 10);
+    background-color: aqua;
+    display: flex-end ;
+    justify-content: space-between;
+ 
+}
+.items{
+    font-size: 50px;
+}
